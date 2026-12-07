@@ -15,9 +15,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/infinity_d2s.mk
+    $(LOCAL_DIR)/rr_d2s.mk
 
 COMMON_LUNCH_CHOICES := \
-    infinity_d2s-eng \
-    infinity_d2s-user \
-    infinity_d2s-userdebug
+    rr_d2s-eng \
+    rr_d2s-user \
+    rr_d2s-userdebug
